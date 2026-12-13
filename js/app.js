@@ -9,7 +9,7 @@ const products = [
     description: "Cortada en MDF de 3 mm con detalle Feliz Navidad e iluminación LED cálida lista para regalar.",
     priceLabel: "$6.500",
     quoteOption: "Cajitas Navideñas LED (8x8x8 cm - $6.500)",
-    image: "assets/caja-navidad-led.jpg"
+    image: "assets/caja-navidad-led.jpeg"
   },
   {
     id: "carrusel-eventos",
