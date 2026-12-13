@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
   <div class="laser-grid" aria-hidden="true"></div>
@@ -16,7 +16,7 @@
     <div class="container topbar-inner">
       <a href="#inicio" class="brand">
         <span class="brand-heart" aria-hidden="true">
-          <img src="assets/logo-corazon.jpg" alt="Logo VicLáser" class="brand-logo-img" />
+          <img src="assets/logo-corazon.jpeg" alt="Logo VicLáser" class="brand-logo-img" />
         </span>
         <span class="brand-text">
           <strong>VICLÁSER</strong>
@@ -27,7 +27,7 @@
       <nav class="nav" aria-label="Navegación principal">
         <a href="#catalogo">Catálogo</a>
         <a href="#simulador">Simulador</a>
-        <a href="#eventos">Alquiler y Cotillón</a>
+        <a href="#eventos">Modalidades</a>
         <a href="#cotizador" class="btn-nav">Cotizar</a>
       </nav>
     </div>
@@ -39,47 +39,45 @@
         <div class="hero-copy">
           <span class="badge">Corte y grabado láser en MDF de 3 mm</span>
           <h1>Precisión láser que <span class="glow-gold">enciende</span> cada momento.</h1>
-          <p class="hero-lead">
-            Cajitas navideñas caladas con luz LED cálida, souvenirs personalizados,
-            carruseles, pochocleras y estructuras encastrables para fiestas y eventos.
-          </p>
+          <div class="hero-offers">
+            <p><strong>Compra personalizada:</strong> souvenirs, cajas, aros, portarretratos y medallones a pedido, por unidad o por cantidad.</p>
+            <p><strong>Alquiler para eventos:</strong> estructuras para candy bar y celebraciones.</p>
+            <p class="offer-note">Podés consultar por una modalidad o por ambas.</p>
+          </div>
           <div class="hero-actions">
-            <a href="#catalogo" class="btn btn-primary">Ver piezas destacadas</a>
-            <a href="#simulador" class="btn btn-ghost">Probar luz y corte</a>
+            <a href="#catalogo" class="btn btn-primary">Ver piezas para comprar</a>
+            <a href="#eventos" class="btn btn-ghost">Ver alquiler para eventos</a>
           </div>
           <div class="hero-metrics">
             <div>
               <strong>$6.500</strong>
-              <span>Cajita LED 8×8×8 cm</span>
+              <span>Cajita LED • Compra personalizada</span>
             </div>
             <div>
-              <strong>3 mm</strong>
-              <span>MDF calado de precisión</span>
+              <strong>A pedido</strong>
+              <span>Souvenirs por unidad o cantidad</span>
             </div>
             <div>
-              <strong>Venta + Alquiler</strong>
-              <span>Souvenirs y candy bar</span>
+              <strong>Alquiler</strong>
+              <span>Estructuras para eventos</span>
             </div>
           </div>
         </div>
 
         <div class="hero-stage">
-          <div class="laser-scan-line" aria-hidden="true"></div>
           <div class="stage-card">
+            <div class="laser-scan-line" aria-hidden="true"></div>
             <div class="stage-header">
               <span>Logo &amp; Identidad VicLáser</span>
               <span class="status-dot">Láser listo</span>
             </div>
             <div class="logo-showcase">
               <div class="logo-ring">
-                <img src="assets/logo-corazon.jpg" alt="Corazón grabado VicLáser en MDF" class="hero-logo-img" />
+                <img src="assets/logo-corazon.jpeg" alt="Corazón grabado VicLáser en MDF" class="hero-logo-img" />
               </div>
               <p class="stage-caption">
                 El corazón grabado en MDF representa la unión entre precisión técnica, calidez artesanal y detalles hechos para durar.
               </p>
-            </div>
-            <div class="stage-footer">
-              <span>Galería activa en <code>assets/</code></span>
             </div>
           </div>
         </div>
@@ -117,20 +115,54 @@
         <div class="simulator-box">
           <div class="sim-controls">
             <div class="control-group">
-              <label>Acabado de la pieza</label>
-              <div class="pill-row" id="finishControls">
-                <button class="pill active" data-finish="natural">MDF Natural</button>
-                <button class="pill" data-finish="blanco">Blanco Mate</button>
-                <button class="pill" data-finish="dorado">Detalle Dorado</button>
+              <label for="modelSelect">Modelo de pieza</label>
+              <select id="modelSelect">
+                <option value="caja">Caja</option>
+                <option value="aro">Aro con luz atrás</option>
+                <option value="portarretrato">Portarretrato</option>
+                <option value="medallon">Moneda / Medallón calado</option>
+                <option value="figura-arbol">Figura calada: Árbol</option>
+                <option value="figura-estrella">Figura calada: Estrella</option>
+                <option value="figura-corazon">Figura calada: Corazón</option>
+              </select>
+            </div>
+
+            <div class="control-group" id="motifControls" hidden>
+              <label for="motifSelect">Diseño calado interior</label>
+              <select id="motifSelect">
+                <option value="paisaje">Paisaje con estrellas</option>
+                <option value="arbol">Árbol decorado</option>
+                <option value="festiva">Escena festiva</option>
+                <option value="mandala">Mandala floral</option>
+                <option value="corazon">Corazón ornamental</option>
+              </select>
+            </div>
+
+            <div class="control-group">
+              <p class="control-label">Dimensiones (cm)</p>
+              <div class="dimension-fields">
+                <div class="dimension-field">
+                  <label for="pieceWidth">Ancho</label>
+                  <input id="pieceWidth" class="dimension-input" type="number" min="6" max="40" step="0.01" value="8" required />
+                </div>
+                <div class="dimension-field">
+                  <label for="pieceHeight">Alto</label>
+                  <input id="pieceHeight" class="dimension-input" type="number" min="6" max="40" step="0.01" value="8" required />
+                </div>
+                <div class="dimension-field">
+                  <label for="pieceDepth">Profundidad</label>
+                  <input id="pieceDepth" class="dimension-input" type="number" min="1" max="25" step="0.01" value="8" required />
+                </div>
               </div>
             </div>
 
             <div class="control-group">
-              <label>Luz LED interna</label>
-              <div class="pill-row" id="ledControls">
-                <button class="pill active" data-led="warm">Cálida Encendida</button>
-                <button class="pill" data-led="pulse">Destello Suave</button>
-                <button class="pill" data-led="off">Luz Apagada</button>
+              <p class="control-label" id="finishLabel">Acabado de la madera</p>
+              <div class="pill-row" id="finishControls" role="group" aria-labelledby="finishLabel">
+                <button type="button" class="pill active" data-finish="natural" aria-pressed="true">MDF natural</button>
+                <button type="button" class="pill" data-finish="blanco" aria-pressed="false">Blanco mate</button>
+                <button type="button" class="pill" data-finish="negro" aria-pressed="false">Madera negra</button>
+                <button type="button" class="pill" data-finish="dorado" aria-pressed="false">Detalle dorado</button>
               </div>
             </div>
 
@@ -138,20 +170,33 @@
               <label for="customLabelInput">Texto / Dedicatoria de prueba</label>
               <input id="customLabelInput" type="text" maxlength="24" value="FELIZ NAVIDAD" placeholder="Ej: FELIZ NAVIDAD o MIS 15" />
             </div>
+
+            <div class="control-group">
+              <p class="control-label" id="textStyleLabel">Terminación del texto</p>
+              <div class="pill-row" id="textStyleControls" role="group" aria-labelledby="textStyleLabel">
+                <button type="button" class="pill active" data-text-style="grabado" aria-pressed="true">Grabado</button>
+                <button type="button" class="pill" data-text-style="calado-sin-luz" aria-pressed="false">Calado sin luz LED</button>
+                <button type="button" class="pill" data-text-style="calado-con-luz" aria-pressed="false">Calado con luz LED</button>
+              </div>
+            </div>
           </div>
 
           <div class="sim-preview">
-            <div id="lanternStage" class="lantern-card finish-natural led-warm">
-              <div class="led-glow" aria-hidden="true"></div>
+            <div id="lanternStage" class="lantern-card model-caja finish-natural style-grabado">
               <div class="lantern-frame">
-                <span class="lantern-tag">8×8×8 cm • MDF 3 mm</span>
+                <span id="lanternDimensionsText" class="lantern-tag">8 × 8 × 8 cm • MDF 3 mm</span>
                 <div class="lantern-cutout" aria-hidden="true">
                   <span>✦</span><span>❄</span><span>✦</span>
                 </div>
-                <strong id="lanternPreviewText">FELIZ NAVIDAD</strong>
-                <small id="lanternStatusText">Guirnalda LED cálida incluida • $6.500</small>
+                <span id="ornamentMotif" class="medallion-motif" aria-hidden="true"></span>
+                <span class="cutout-light-leak" aria-hidden="true"></span>
+                <strong id="lanternPreviewText" class="preview-text">FELIZ NAVIDAD</strong>
+                <small id="lanternStatusText">MDF natural • Grabado • MDF 3 mm</small>
               </div>
             </div>
+            <p id="previewSummary" class="preview-summary" aria-live="polite">
+              Caja • 8 × 8 × 8 cm • MDF natural • “FELIZ NAVIDAD” • Grabado
+            </p>
           </div>
         </div>
       </div>
@@ -161,34 +206,36 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="eyebrow">Modelo híbrido para fiestas</span>
-            <h2>Alquilá la estructura grande y llevate los detalles personalizados</h2>
+            <span class="eyebrow">Elegí cómo querés hacer tu pedido</span>
+            <h2>Compra personalizada o alquiler para eventos</h2>
+            <p class="section-intro">Podés elegir una modalidad o consultarnos por ambas.</p>
           </div>
         </div>
 
         <div class="split-cards">
           <article class="info-panel">
-            <h3>Para alquilar en eventos (encastrables)</h3>
+            <span class="offer-label rental-label">ALQUILER</span>
+            <h3>Estructuras para eventos</h3>
             <p>
-              Carruseles giratorios, carritos pochocleros de candy bar, alzadas portacupcakes,
-              bandejas escalonadas, atriles y faroles con luz LED. Se arman sin pegamento y
-              se adaptan a la paleta de cada fiesta.
+              Alquilá carruseles giratorios, carritos pochocleros, alzadas para cupcakes,
+              bandejas, atriles y faroles LED para tu candy bar o celebración.
             </p>
             <ul>
-              <li>Ideal para cumpleaños infantiles, 15 años, bautismos y casamientos</li>
-              <li>Estructuras firmes y fáciles de ubicar en mesas principales o candy bar</li>
+              <li>Consultá disponibilidad para cumpleaños, 15 años, bautismos y casamientos</li>
+              <li>El alquiler se cotiza según el tipo de evento y la fecha</li>
             </ul>
           </article>
 
           <article class="info-panel highlight-panel">
-            <h3>Para vender personalizados por cantidad</h3>
+            <span class="offer-label purchase-label">COMPRA PERSONALIZADA</span>
+            <h3>Piezas a pedido en MDF</h3>
             <p>
-              Cajitas pochocleras individuales, cajitas luminosas de 8×8×8 cm con nombre o fecha,
-              cake toppers calados, llaveros, servilleteros y carteles corpóreos.
+              Comprá souvenirs, cajas, aros, portarretratos, medallones y figuras caladas con
+              nombres, fechas o diseños elegidos.
             </p>
             <ul>
-              <li>Cortados a medida con nombres, edades, escudos o frases temáticas</li>
-              <li>Combos listos para sumar souvenirs a cualquier alquiler de mesa</li>
+              <li>Pedidos personalizados por unidad o en packs</li>
+              <li>Consultá precio por cantidad para fiestas y celebraciones</li>
             </ul>
           </article>
         </div>
@@ -213,10 +260,10 @@
             <div class="field">
               <label for="serviceType">Tipo de pedido</label>
               <select id="serviceType">
-                <option value="Cajitas Navideñas LED (8x8x8 cm - $6.500)">Cajitas Navideñas LED (8×8×8 cm - $6.500)</option>
-                <option value="Alquiler de Carrusel / Pochoclera / Candy Bar">Alquiler de Carrusel / Pochoclera / Candy Bar</option>
-                <option value="Souvenirs / Cake Toppers / Cotillón Personalizado">Souvenirs / Cake Toppers / Cotillón Personalizado</option>
-                <option value="Combo Alquiler + Souvenirs Personalizados">Combo Alquiler + Souvenirs Personalizados</option>
+                <option value="Compra personalizada: Cajita LED (8×8×8 cm - $6.500)">Compra personalizada: Cajita LED (8×8×8 cm - $6.500)</option>
+                <option value="Alquiler de estructuras para eventos">Alquiler de estructuras para eventos</option>
+                <option value="Compra personalizada: souvenirs y piezas MDF a pedido">Compra personalizada: souvenirs y piezas MDF a pedido</option>
+                <option value="Consulta por alquiler y compra personalizada">Consulta por alquiler y compra personalizada</option>
               </select>
             </div>
             <div class="field">
@@ -226,12 +273,26 @@
           </div>
 
           <div class="field">
-            <label for="orderNotes">Detalles (colores, nombres, fecha del evento o zona)</label>
-            <textarea id="orderNotes" rows="3" placeholder="Ej: 6 cajitas navideñas con luz LED, 3 en blanco y 3 en madera natural..."></textarea>
+            <label for="orderContext">Contexto del pedido</label>
+            <select id="orderContext">
+              <option value="Pedido individual">Pedido individual</option>
+              <option value="Fiesta o evento">Fiesta o evento</option>
+              <option value="Consulta por cantidad">Consulta por cantidad</option>
+              <option value="Evento y consulta por cantidad">Evento y consulta por cantidad</option>
+            </select>
+          </div>
+
+          <p id="orderSummary" class="order-summary" aria-live="polite">
+            Modalidad: Compra personalizada • Pedido individual • Cantidad estimada: 6
+          </p>
+
+          <div class="field">
+            <label for="orderNotes">Detalles (modelos, nombres, fecha del evento o zona)</label>
+            <textarea id="orderNotes" rows="3" placeholder="Ej: souvenirs personalizados para un cumpleaños, 30 unidades; consultar también por alquiler de carrusel."></textarea>
           </div>
 
           <div class="form-actions">
-            <button type="submit" class="btn btn-primary">Generar mensaje para WhatsApp</button>
+            <button id="quoteSubmitButton" type="submit" class="btn btn-primary">Enviar configuración por WhatsApp</button>
             <span id="quoteFeedback" class="quote-feedback" aria-live="polite"></span>
           </div>
         </form>
