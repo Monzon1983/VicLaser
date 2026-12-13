@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VicLáser | Corte Láser MDF, Luces LED y Cotillón</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="laser-grid" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#inicio" class="brand">
+        <span class="brand-heart" aria-hidden="true">
+          <img src="assets/logo-corazon.jpg" alt="Logo VicLáser" class="brand-logo-img" />
+        </span>
+        <span class="brand-text">
+          <strong>VICLÁSER</strong>
+          <small>MDF • Luz LED • Eventos</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#simulador">Simulador</a>
+        <a href="#eventos">Alquiler y Cotillón</a>
+        <a href="#cotizador" class="btn-nav">Cotizar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="badge">Corte y grabado láser en MDF de 3 mm</span>
+          <h1>Precisión láser que <span class="glow-gold">enciende</span> cada momento.</h1>
+          <p class="hero-lead">
+            Cajitas navideñas caladas con luz LED cálida, souvenirs personalizados,
+            carruseles, pochocleras y estructuras encastrables para fiestas y eventos.
+          </p>
+          <div class="hero-actions">
+            <a href="#catalogo" class="btn btn-primary">Ver piezas destacadas</a>
+            <a href="#simulador" class="btn btn-ghost">Probar luz y corte</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <strong>$6.500</strong>
+              <span>Cajita LED 8×8×8 cm</span>
+            </div>
+            <div>
+              <strong>3 mm</strong>
+              <span>MDF calado de precisión</span>
+            </div>
+            <div>
+              <strong>Venta + Alquiler</strong>
+              <span>Souvenirs y candy bar</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stage">
+          <div class="laser-scan-line" aria-hidden="true"></div>
+          <div class="stage-card">
+            <div class="stage-header">
+              <span>Logo &amp; Identidad VicLáser</span>
+              <span class="status-dot">Láser listo</span>
+            </div>
+            <div class="logo-showcase">
+              <div class="logo-ring">
+                <img src="assets/logo-corazon.jpg" alt="Corazón grabado VicLáser en MDF" class="hero-logo-img" />
+              </div>
+              <p class="stage-caption">
+                El corazón grabado en MDF representa la unión entre precisión técnica, calidez artesanal y detalles hechos para durar.
+              </p>
+            </div>
+            <div class="stage-footer">
+              <span>Galería activa en <code>assets/</code></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalogo" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Catálogo VicLáser</span>
+            <h2>Piezas pensadas para regalar, decorar y lucir en tu mesa</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filtrar catálogo">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="navidad">Navidad LED</button>
+            <button class="filter-btn" data-filter="alquiler">Alquiler Eventos</button>
+            <button class="filter-btn" data-filter="personalizado">Personalizados</button>
+          </div>
+        </div>
+
+        <div id="catalogGrid" class="catalog-grid"></div>
+      </div>
+    </section>
+
+    <section id="simulador" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Experiencia interactiva</span>
+            <h2>Simulá el efecto de luz cálida y terminación sobre la pieza</h2>
+          </div>
+        </div>
+
+        <div class="simulator-box">
+          <div class="sim-controls">
+            <div class="control-group">
+              <label>Acabado de la pieza</label>
+              <div class="pill-row" id="finishControls">
+                <button class="pill active" data-finish="natural">MDF Natural</button>
+                <button class="pill" data-finish="blanco">Blanco Mate</button>
+                <button class="pill" data-finish="dorado">Detalle Dorado</button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <label>Luz LED interna</label>
+              <div class="pill-row" id="ledControls">
+                <button class="pill active" data-led="warm">Cálida Encendida</button>
+                <button class="pill" data-led="pulse">Destello Suave</button>
+                <button class="pill" data-led="off">Luz Apagada</button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <label for="customLabelInput">Texto / Dedicatoria de prueba</label>
+              <input id="customLabelInput" type="text" maxlength="24" value="FELIZ NAVIDAD" placeholder="Ej: FELIZ NAVIDAD o MIS 15" />
+            </div>
+          </div>
+
+          <div class="sim-preview">
+            <div id="lanternStage" class="lantern-card finish-natural led-warm">
+              <div class="led-glow" aria-hidden="true"></div>
+              <div class="lantern-frame">
+                <span class="lantern-tag">8×8×8 cm • MDF 3 mm</span>
+                <div class="lantern-cutout" aria-hidden="true">
+                  <span>✦</span><span>❄</span><span>✦</span>
+                </div>
+                <strong id="lanternPreviewText">FELIZ NAVIDAD</strong>
+                <small id="lanternStatusText">Guirnalda LED cálida incluida • $6.500</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="eventos" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Modelo híbrido para fiestas</span>
+            <h2>Alquilá la estructura grande y llevate los detalles personalizados</h2>
+          </div>
+        </div>
+
+        <div class="split-cards">
+          <article class="info-panel">
+            <h3>Para alquilar en eventos (encastrables)</h3>
+            <p>
+              Carruseles giratorios, carritos pochocleros de candy bar, alzadas portacupcakes,
+              bandejas escalonadas, atriles y faroles con luz LED. Se arman sin pegamento y
+              se adaptan a la paleta de cada fiesta.
+            </p>
+            <ul>
+              <li>Ideal para cumpleaños infantiles, 15 años, bautismos y casamientos</li>
+              <li>Estructuras firmes y fáciles de ubicar en mesas principales o candy bar</li>
+            </ul>
+          </article>
+
+          <article class="info-panel highlight-panel">
+            <h3>Para vender personalizados por cantidad</h3>
+            <p>
+              Cajitas pochocleras individuales, cajitas luminosas de 8×8×8 cm con nombre o fecha,
+              cake toppers calados, llaveros, servilleteros y carteles corpóreos.
+            </p>
+            <ul>
+              <li>Cortados a medida con nombres, edades, escudos o frases temáticas</li>
+              <li>Combos listos para sumar souvenirs a cualquier alquiler de mesa</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cotizador" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Pedido rápido</span>
+            <h2>Armá tu consulta y mandála directo por WhatsApp</h2>
+          </div>
+        </div>
+
+        <form id="quoteForm" class="quote-form">
+          <div class="form-row">
+            <div class="field">
+              <label for="clientName">Tu nombre</label>
+              <input id="clientName" type="text" placeholder="Ej: Valeria Gómez" required />
+            </div>
+            <div class="field">
+              <label for="serviceType">Tipo de pedido</label>
+              <select id="serviceType">
+                <option value="Cajitas Navideñas LED (8x8x8 cm - $6.500)">Cajitas Navideñas LED (8×8×8 cm - $6.500)</option>
+                <option value="Alquiler de Carrusel / Pochoclera / Candy Bar">Alquiler de Carrusel / Pochoclera / Candy Bar</option>
+                <option value="Souvenirs / Cake Toppers / Cotillón Personalizado">Souvenirs / Cake Toppers / Cotillón Personalizado</option>
+                <option value="Combo Alquiler + Souvenirs Personalizados">Combo Alquiler + Souvenirs Personalizados</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="itemQty">Cantidad aproximada</label>
+              <input id="itemQty" type="number" min="1" max="500" value="6" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="orderNotes">Detalles (colores, nombres, fecha del evento o zona)</label>
+            <textarea id="orderNotes" rows="3" placeholder="Ej: 6 cajitas navideñas con luz LED, 3 en blanco y 3 en madera natural..."></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Generar mensaje para WhatsApp</button>
+            <span id="quoteFeedback" class="quote-feedback" aria-live="polite"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>VICLÁSER</strong>
+        <p>Corte y grabado láser en MDF • Luces LED • Cotillón y eventos</p>
+      </div>
+      <p class="footer-note">Hecho con dedicación artesanal y tecnología láser.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
