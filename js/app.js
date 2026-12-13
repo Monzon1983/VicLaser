@@ -1,4 +1,4 @@
-const WHATSAPP_NUMBER = "5493541000000"; // Reemplazá por tu número con código de país (sin + ni espacios)
+const WHATSAPP_NUMBER = "5493517070421"; // Reemplazá por tu número con código de país (sin + ni espacios)
 
 const products = [
   {
