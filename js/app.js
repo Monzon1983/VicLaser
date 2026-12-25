@@ -11,7 +11,7 @@ const products = [
   {
     id: "caja-navidad-led",
     category: "navidad",
-    badge: "Compra personalizada",
+    badge: "Navidad LED",
     title: "Cajita Calada 8×8×8 cm + Luz LED",
     description: "Cortada en MDF de 3 mm con detalle Feliz Navidad e iluminación LED cálida lista para regalar.",
     priceLabel: "$6.500",
@@ -31,7 +31,7 @@ const products = [
   {
     id: "pochoclera-candybar",
     category: "alquiler",
-    badge: "Alquiler para eventos",
+    badge: "Alquiler Eventos",
     title: "Carrito Pochoclero",
     description: "Alquiler del carrito para cumpleaños, fiestas y celebraciones. Consultá disponibilidad y condiciones.",
     priceLabel: "Consultar alquiler",
@@ -41,17 +41,158 @@ const products = [
   {
     id: "cotillon-personalizado",
     category: "personalizado",
-    badge: "Compra personalizada",
+    badge: "Personalizados",
     title: "Souvenirs y Piezas MDF a Pedido",
     description: "Cajas, aros, portarretratos, medallones y figuras caladas con nombres o diseños. Pedidos por unidad, packs o cantidad para fiestas.",
     priceLabel: "Por unidad / cantidad",
     quoteOption: quoteOptions.personalizados,
     image: ""
+  },
+  {
+    id: "arbol-vida-calado",
+    category: "personalizado",
+    badge: "Personalizados",
+    title: "Árbol de la Vida Calado",
+    description: "Diseño circular calado en MDF de 3 mm con acabado de precisión. Ideal para decorar o regalar.",
+    priceLabel: "A pedido",
+    actionLabel: "Consultar medida y precio",
+    quoteOption: quoteOptions.personalizados,
+    image: "assets/arbol-vida.jpeg.jpeg"
+  },
+  {
+    id: "primer-anito",
+    category: "personalizado",
+    badge: "Personalizados",
+    title: "Portarretrato \"Mi Primer Añito\"",
+    description: "Cuadro personalizado mes a mes con nombre, apliques en relieve y pintura a elección.",
+    priceLabel: "A pedido",
+    actionLabel: "Pedir personalizado",
+    quoteOption: quoteOptions.personalizados,
+    image: "assets/primer-anito.jpeg.jpeg"
+  },
+  {
+    id: "candy-bar",
+    category: "alquiler",
+    badge: "Alquiler Eventos",
+    title: "Carrito Candy Bar y Pochocleras",
+    description: "Estructura en MDF para mesa dulce, cumpleaños y eventos, con cajitas porta-pochoclo.",
+    priceLabel: "A pedido",
+    actionLabel: "Consultar alquiler",
+    quoteOption: quoteOptions.alquiler,
+    image: "assets/candy-bar.jpeg.jpeg"
+  },
+  {
+    id: "mandalas-navidad",
+    category: "navidad",
+    badge: "Navidad LED",
+    title: "Piezas Caladas Navideñas (Copos y Mandalas)",
+    description: "Laterales calados con diseño de copo de nieve y mandala listos para armar en cajitas LED.",
+    priceLabel: "A pedido",
+    actionLabel: "Consultar pack o unidad",
+    quoteOption: quoteOptions.personalizados,
+    image: "assets/mandalas-navidad.jpeg.jpeg"
+  },
+  {
+    id: "nombres-mdf",
+    category: "personalizado",
+    badge: "Personalizados",
+    title: "Nombres y Letras Personalizadas",
+    description: "Grabado y corte de nombres a pedido en distintos estilos de tipografía sobre MDF de 3 mm.",
+    priceLabel: "A pedido",
+    actionLabel: "Cotizar mi nombre",
+    quoteOption: quoteOptions.personalizados,
+    image: "assets/nombres-mdf.jpeg.jpeg"
+  },
+  {
+    id: "casita-munecas",
+    category: "personalizado",
+    badge: "Personalizados",
+    title: "Casita de Muñecas con Luz LED",
+    description: "Casita de 2 pisos en MDF de 3 mm con muebles interiores cortados a láser e iluminación LED cálida/fría.",
+    priceLabel: "A pedido",
+    actionLabel: "Consultar medida y precio",
+    quoteOption: quoteOptions.personalizados,
+    image: "assets/casita-munecas.jpeg",
+    gallery: [
+      "assets/casita-munecas.jpeg",
+      "assets/casita-munecas2.jpeg",
+      "assets/interior-casita.jpeg",
+      "assets/interior-casita2.jpeg",
+      "assets/interior-casita3.jpeg"
+    ]
+  },
+  {
+    id: "esferas-navidad",
+    category: "navidad",
+    badge: "Navidad LED",
+    title: "Esferas Navideñas Caladas",
+    description: "Adornos colgantes calados con distintos diseños y cinta dorada, listos para el árbol o regalar.",
+    priceLabel: "A pedido",
+    actionLabel: "Consultar pack o unidad",
+    quoteOption: quoteOptions.personalizados,
+    image: "assets/esferas-navidad.jpeg"
+  },
+  {
+    id: "aro-navidad",
+    category: "navidad",
+    badge: "Navidad LED",
+    title: "Aro Navideño \"Felices Fiestas\"",
+    description: "Aro circular decorativo para puerta o pared con copos de nieve en relieve y dijes colgantes.",
+    priceLabel: "A pedido",
+    actionLabel: "Consultar disponibilidad",
+    quoteOption: quoteOptions.personalizados,
+    image: "assets/aro de navidad2.jpeg"
+  },
+  {
+    id: "mas-adornos",
+    category: "navidad",
+    badge: "Navidad LED",
+    title: "Set Cajitas y Casitas Caladas",
+    description: "Piezas armadas en MDF con diseños de corazones, copos y mandalas. Ideales para velas LED o souvenirs.",
+    priceLabel: "A pedido",
+    actionLabel: "Pedir por unidad o cantidad",
+    quoteOption: quoteOptions.personalizados,
+    image: "assets/mas-adornos.jpeg",
+    gallery: ["assets/mas-adornos.jpeg", "assets/mas-adornos2.jpeg"]
+  },
+  {
+    id: "adorno-mama",
+    category: "personalizado",
+    badge: "Personalizados",
+    title: "Placa Grabada \"L'amour d'une mère\"",
+    description: "Adorno circular con base y grabado láser personalizado con frase e ilustración.",
+    priceLabel: "A pedido",
+    actionLabel: "Cotizar diseño personalizado",
+    quoteOption: quoteOptions.personalizados,
+    image: "assets/adorno-mama.jpeg",
+    gallery: ["assets/adorno-mama.jpeg", "assets/adorno-mama2.jpeg"]
+  },
+  {
+    id: "trabajos-realizados",
+    category: "navidad",
+    badge: "Navidad LED",
+    title: "Combo Caja Corazón + Casita LED",
+    description: "Combinación de caja calada con diseño de corazón y casita navideña con arbolito.",
+    priceLabel: "A pedido",
+    actionLabel: "Consultar precio",
+    quoteOption: quoteOptions.personalizados,
+    image: "assets/trabajos-realizados.jpeg"
   }
 ];
 
 const catalogGrid = document.getElementById("catalogGrid");
 const filterButtons = document.querySelectorAll(".filter-btn");
+const htmlEscapes = {
+  "&": "&amp;",
+  "<": "&lt;",
+  ">": "&gt;",
+  "\"": "&quot;",
+  "'": "&#39;"
+};
+
+function escapeHTML(value) {
+  return String(value).replace(/[&<>"']/g, (character) => htmlEscapes[character]);
+}
 
 function renderCatalog(filter = "all") {
   const filtered = filter === "all"
@@ -59,12 +200,21 @@ function renderCatalog(filter = "all") {
     : products.filter((item) => item.category === filter);
 
   catalogGrid.innerHTML = filtered.map((item) => {
-    const actionLabel = item.quoteOption === quoteOptions.alquiler
+    const actionLabel = item.actionLabel || (item.quoteOption === quoteOptions.alquiler
       ? "Consultar alquiler"
-      : "Consultar compra";
+      : "Consultar compra");
+    const galleryMarkup = item.gallery
+      ? `<div class="product-thumbnails" role="group" aria-label="Fotos de ${escapeHTML(item.title)}">
+          ${item.gallery.map((image, index) => `
+            <button type="button" class="product-thumbnail${index === 0 ? " active" : ""}" data-image="${escapeHTML(image)}" data-alt="${escapeHTML(`${item.title} - foto ${index + 1}`)}" aria-label="Ver foto ${index + 1}" aria-pressed="${index === 0}">
+              <img src="${escapeHTML(image)}" alt="" loading="lazy" />
+            </button>
+          `).join("")}
+        </div>`
+      : "";
     const visualContent = item.image
-      ? `<span class="visual-badge">${item.badge}</span><img src="${item.image}" alt="${item.title}" />`
-      : `<span class="visual-badge">${item.badge}</span><span class="visual-placeholder" aria-hidden="true">✦</span>`;
+      ? `<span class="visual-badge">${escapeHTML(item.badge)}</span><img class="product-main-image" src="${escapeHTML(item.image)}" alt="${escapeHTML(item.title)}" loading="lazy" />${galleryMarkup}`
+      : `<span class="visual-badge">${escapeHTML(item.badge)}</span><span class="visual-placeholder" aria-hidden="true">✦</span>`;
 
     return `
       <article class="product-card">
@@ -72,12 +222,12 @@ function renderCatalog(filter = "all") {
           ${visualContent}
         </div>
         <div class="product-body">
-          <h3>${item.title}</h3>
-          <p>${item.description}</p>
+          <h3>${escapeHTML(item.title)}</h3>
+          <p>${escapeHTML(item.description)}</p>
         </div>
         <div class="product-meta">
-          <span class="price-tag">${item.priceLabel}</span>
-          <button type="button" class="select-item-btn" data-quote="${item.quoteOption}">${actionLabel}</button>
+          <span class="price-tag">${escapeHTML(item.priceLabel)}</span>
+          <button type="button" class="select-item-btn" data-quote="${escapeHTML(item.quoteOption)}" data-product="${escapeHTML(item.title)}">${escapeHTML(actionLabel)}</button>
         </div>
       </article>
     `;
@@ -87,8 +237,27 @@ function renderCatalog(filter = "all") {
     btn.addEventListener("click", () => {
       const select = document.getElementById("serviceType");
       select.value = btn.dataset.quote;
+      const orderNotes = document.getElementById("orderNotes");
+      const existingNotes = orderNotes.value
+        .split("\n")
+        .filter((line) => !line.startsWith("Producto del catálogo:"));
+      orderNotes.value = [`Producto del catálogo: ${btn.dataset.product}`, ...existingNotes].filter(Boolean).join("\n");
       updateOrderSummary();
       document.getElementById("cotizador").scrollIntoView({ behavior: "smooth" });
+    });
+  });
+
+  document.querySelectorAll(".product-thumbnail").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const visual = btn.closest(".product-visual");
+      const mainImage = visual.querySelector(".product-main-image");
+      mainImage.src = btn.dataset.image;
+      mainImage.alt = btn.dataset.alt;
+      visual.querySelectorAll(".product-thumbnail").forEach((thumbnail) => {
+        const isSelected = thumbnail === btn;
+        thumbnail.classList.toggle("active", isSelected);
+        thumbnail.setAttribute("aria-pressed", String(isSelected));
+      });
     });
   });
 }
@@ -390,3 +559,34 @@ quoteForm.addEventListener("submit", (e) => {
 
 renderCatalog();
 updateSimulator();
+
+const whatsappFloat = document.querySelector(".whatsapp-float");
+const quoteSection = document.getElementById("cotizador");
+
+if (whatsappFloat && quoteSection) {
+  const updateFloatingWhatsappVisibility = () => {
+    const sectionBounds = quoteSection.getBoundingClientRect();
+    const sectionIsVisible = sectionBounds.bottom > 0 && sectionBounds.top < window.innerHeight;
+    const buttonBounds = whatsappFloat.getBoundingClientRect();
+    const overlapsMobileContent = window.matchMedia("(max-width: 560px)").matches
+      && Array.from(document.querySelectorAll("main *")).some((element) => {
+        const hasText = element.children.length === 0 && element.textContent.trim();
+        const isInteractiveOrMedia = element.matches("a, button, input, select, textarea, img, video");
+        if (!hasText && !isInteractiveOrMedia) return false;
+
+        const contentBounds = element.getBoundingClientRect();
+        return contentBounds.width > 0
+          && contentBounds.height > 0
+          && contentBounds.left < buttonBounds.right
+          && contentBounds.right > buttonBounds.left
+          && contentBounds.top < buttonBounds.bottom
+          && contentBounds.bottom > buttonBounds.top;
+      });
+
+    whatsappFloat.classList.toggle("is-hidden", sectionIsVisible || overlapsMobileContent);
+  };
+
+  window.addEventListener("scroll", updateFloatingWhatsappVisibility, { passive: true });
+  window.addEventListener("resize", updateFloatingWhatsappVisibility);
+  updateFloatingWhatsappVisibility();
+}
